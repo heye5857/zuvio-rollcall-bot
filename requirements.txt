@@ -1,0 +1,5 @@
+bs4
+selenium
+webdriver_manager
+customtkinter
+tkintermapview
